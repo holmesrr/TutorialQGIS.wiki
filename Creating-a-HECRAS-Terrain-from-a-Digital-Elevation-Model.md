@@ -1,0 +1,1 @@
+In this tutorial we will format a Digital Elevation Model (DEM) and import it into HECRAS to create a HECRAS terrain.
