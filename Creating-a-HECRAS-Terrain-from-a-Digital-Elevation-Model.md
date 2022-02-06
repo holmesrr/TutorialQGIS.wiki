@@ -4,6 +4,7 @@ Elevation data can be obtained at https://apps.nationalmap.gov/downloader/#/
 
 We will use the USGS 1m DEM that covers Maramec Spring State Park. The download link can be found at: https://www.sciencebase.gov/catalog/item/5eacffcf82cefae35a25205b
 
+### Editing the DEM
 Once we have downloaded the DEM we will create a new QGIS project and add the DEM to the project. Our project should look like this:
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P2.PNG)
 
@@ -22,6 +23,7 @@ The result of the clipping process should look like this:
 
 Once the DEM is formatted the way we want it, we will save it as "MaramecSpringPark.tif" through the export options found by right-clicking the "Clipped" raster layer. The DEM is now ready to be used in HECRAS for a terrain.
 
+### Creating the RAS Terrain
 We now will open our HEC-RAS project and go to RASMapper. We will right-click on Terrains and select "Create a New RAS Terrain."
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P9.PNG)
 
