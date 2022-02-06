@@ -28,6 +28,6 @@ We now will open our HEC-RAS project and go to RASMapper. We will right-click on
 We can select our DEM by clicking the "+" button. The Terrain creation dialogue box should look like this:
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P10.PNG)
 
-Once the terrain creation is complete you can zoom in on the spring. Note the water surface is represented by long triangles. The underlying bathymettry is not currently represented in our DEM so we will need to create it in another tutorial.
+Once the terrain creation is complete you can zoom in on the spring. Note the water surface is represented by long triangles. The underlying bathymetry is not currently represented in our DEM so we will need to create it in another tutorial.
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P12.PNG)
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P13.PNG)
