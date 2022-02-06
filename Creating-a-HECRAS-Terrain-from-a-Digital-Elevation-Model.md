@@ -20,4 +20,14 @@ Once the Extraction Mask is created we will save it. Then we will select "Clip R
 The result of the clipping process should look like this:
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P7.PNG)
 
-Once the DEM is formatted the way we want it, we will save it as "MaramexSpringPark.tif" through the export options found by right-clicking the "Clipped" raster layer. The DEM is now ready to be used in HECRAS for a terrain.
+Once the DEM is formatted the way we want it, we will save it as "MaramecSpringPark.tif" through the export options found by right-clicking the "Clipped" raster layer. The DEM is now ready to be used in HECRAS for a terrain.
+
+We now will open our HEC-RAS project and go to RASMapper. We will right-click on Terrains and select "Create a New RAS Terrain."
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P9.PNG)
+
+We can select our DEM by clicking the "+" button. The Terrain creation dialogue box should look like this:
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P10.PNG)
+
+Once the terrain creation is complete you can zoom in on the spring. Note the water surface is represented by long triangles. The underlying bathymettry is not currently represented in our DEM so we will need to create it in another tutorial.
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P12.PNG)
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P13.PNG)
