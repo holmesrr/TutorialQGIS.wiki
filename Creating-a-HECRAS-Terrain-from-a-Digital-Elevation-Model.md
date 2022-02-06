@@ -6,3 +6,18 @@ We will use the USGS 1m DEM that covers Maramec Spring State Park. The download 
 
 Once we have downloaded the DEM we will create a new QGIS project and add the DEM to the project. Our project should look like this:
 ![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P2.PNG)
+
+Next, we will zoom into our area of interest (AOI). We will create a new vector layer and make it a polygon shapefile with the same projection as our DEM (UTM15N). The vector layer will be called Extraction Mask and should look like this:
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P3.PNG)
+
+Once the vector layer is added we will edit it and create a polygon that covers our AOI. The editing step and results should look like the next two images:
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P4.PNG)
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P5.PNG)
+
+Once the Extraction Mask is created we will save it. Then we will select "Clip Raster by Mask" from the "Raster" dropdown menu under "Extraction" and select the parameters shown in the image:
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P6.PNG)
+
+The result of the clipping process should look like this:
+![](https://github.com/holmesrr/TutorialQGIS/blob/main/Photos/T1%20P7.PNG)
+
+Once the DEM is formatted the way we want it, we will save it as "MaramexSpringPark.tif" through the export options found by right-clicking the "Clipped" raster layer. The DEM is now ready to be used in HECRAS for a terrain.
